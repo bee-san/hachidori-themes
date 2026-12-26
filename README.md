@@ -1,6 +1,6 @@
 # Hachidori themes
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 Reviewed popup renderers for [Hachidori](https://github.com/bee-san/hachidori).
 Themes **become the popup**: they create their own DOM directly from lookup data.
